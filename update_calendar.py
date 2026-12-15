@@ -11,20 +11,38 @@ BULLETIN_PAGE_URL = "https://stpiusvchapel.org"
 OUTPUT_ICS_FILE = "bulletin.ics"
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 
-def get_latest_pdf_url(page_url):
+def get_bulletin_media(page_url):
     headers = {"User-Agent": "Mozilla/5.0"}
     resp = requests.get(page_url, headers=headers, timeout=15)
     resp.raise_for_status()
     clean_html = resp.text.replace(r"\/", "/")
-    match = re.search(r'https://stpiusvchapel\.org/wp-content/uploads/[^"\'\s>]+\.pdf', clean_html)
-    if not match:
-        raise ValueError("Could not find a PDF link on the bulletin page.")
-    return match.group(0)
 
-def extract_events_from_pdf(pdf_bytes):
+    # 1. Check for a PDF link first
+    pdf_match = re.search(r'https://stpiusvchapel\.org/wp-content/uploads/[^"\'\s>]+\.pdf', clean_html)
+    if pdf_match:
+        pdf_bytes = requests.get(pdf_match.group(0), headers=headers, timeout=20).content
+        return [types.Part.from_bytes(data=pdf_bytes, mime_type="application/pdf")]
+
+    # 2. Otherwise grab the bulletin images posted inside the page content
+    content_area = clean_html.split("Chapel Bulletin", 1)[-1].split("Contact Info", 1)[0]
+    img_urls = re.findall(r'https://stpiusvchapel\.org/wp-content/uploads/[^"\'\s>]+\.(?:jpg|jpeg|png)', content_area, re.IGNORECASE)
+    
+    # Remove duplicate URLs while keeping page order
+    unique_imgs = list(dict.fromkeys(img_urls))
+    if not unique_imgs:
+        raise ValueError("Could not find any PDF or bulletin images on the page.")
+
+    parts = []
+    for url in unique_imgs:
+        mime = "image/png" if url.lower().endswith(".png") else "image/jpeg"
+        img_bytes = requests.get(url, headers=headers, timeout=20).content
+        parts.append(types.Part.from_bytes(data=img_bytes, mime_type=mime))
+    return parts
+
+def extract_events(media_parts):
     client = genai.Client(api_key=GEMINI_API_KEY)
     prompt = """
-    Extract all scheduled events, special Masses, devotions, meetings, and announcements with dates from this 2-page church bulletin.
+    Extract all scheduled events, special Masses, devotions, meetings, and announcements with dates from this church bulletin.
     Return ONLY a raw JSON array of objects (no markdown formatting) using this exact structure:
     [
       {
@@ -42,10 +60,7 @@ def extract_events_from_pdf(pdf_bytes):
     """
     response = client.models.generate_content(
         model="gemini-2.5-flash",
-        contents=[
-            types.Part.from_bytes(data=pdf_bytes, mime_type="application/pdf"),
-            prompt
-        ]
+        contents=media_parts + [prompt]
     )
     raw_text = response.text.strip()
     if raw_text.startswith("```"):
@@ -68,7 +83,6 @@ def build_ics(events_data, output_path):
         f.writelines(cal.serialize_iter())
 
 if __name__ == "__main__":
-    pdf_url = get_latest_pdf_url(BULLETIN_PAGE_URL)
-    pdf_data = requests.get(pdf_url, timeout=20).content
-    events = extract_events_from_pdf(pdf_data)
+    media = get_bulletin_media(BULLETIN_PAGE_URL)
+    events = extract_events(media)
     build_ics(events, OUTPUT_ICS_FILE)
