@@ -7,7 +7,7 @@ from google import genai
 from google.genai import types
 from ics import Calendar, Event
 
-BULLETIN_PAGE_URL = "https://stpiusvchapel.org"
+BULLETIN_PAGE_URL = "https://stpiusvchapel.org" + "/bulletin/"
 OUTPUT_ICS_FILE = "bulletin.ics"
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 
@@ -59,7 +59,7 @@ def extract_events(media_parts):
     - If an event is all-day (no specific time), use "YYYY-MM-DDT09:00:00-05:00" to "YYYY-MM-DDT10:00:00-05:00".
     """
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=media_parts + [prompt]
     )
     raw_text = response.text.strip()
