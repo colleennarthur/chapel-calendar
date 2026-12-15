@@ -2,6 +2,7 @@ import os
 import re
 import json
 import hashlib
+from datetime import timedelta
 import requests
 from google import genai
 from google.genai import types
@@ -55,6 +56,7 @@ def extract_events(media_parts):
     ]
     Rules:
     - Use America/New_York offset (-05:00 for EST, -04:00 for EDT).
+    - Ensure the end time is always strictly after the start time.
     - If an event has no end time listed, set the end time to 1 hour after the start time.
     - If an event is all-day (no specific time), use "YYYY-MM-DDT09:00:00-05:00" to "YYYY-MM-DDT10:00:00-05:00".
     """
@@ -73,7 +75,12 @@ def build_ics(events_data, output_path):
         event = Event()
         event.name = item["title"]
         event.begin = item["start"]
-        event.end = item["end"]
+        try:
+            event.end = item["end"]
+            if event.end <= event.begin:
+                event.end = event.begin + timedelta(hours=1)
+        except Exception:
+            event.end = event.begin + timedelta(hours=1)
         event.location = item.get("location", "8 Pond Place, Oyster Bay Cove, NY 11771")
         event.description = item.get("description", "")
         uid_seed = f"{item['title']}-{item['start'][:10]}"
