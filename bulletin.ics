@@ -2,156 +2,156 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:St. Eusebius\, BpM\, Ember Wednesday. Day of fast and partial abstinence.
-DTEND:20261216T170000Z
-LOCATION:Melville
-DTSTART:20261216T160000Z
-SUMMARY:Ember Wednesday Mass
-UID:8c59fc34fec334020491237bd6726865@stpiusvchapel.org
+DESCRIPTION:Morning Masses at both locations.
+DTEND:20261225T153000Z
+LOCATION:Melville & Oyster Bay
+DTSTART:20261225T143000Z
+SUMMARY:Christmas Morning Mass
+UID:a0830b02cd49e74103ae739fa84b800b@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:The Rosary will be recited after the 8:00am Mass in reparation for the crime of abortion.
-DTEND:20261219T143000Z
-LOCATION:Oyster Bay
-DTSTART:20261219T134500Z
-SUMMARY:Fr. Randolph Right to Life Group Rosary
-UID:3c20cb3ac1af6512839ad1e3b5504cef@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Fourth Sunday of Advent
-DTEND:20261220T140000Z
-LOCATION:Melville
-DTSTART:20261220T130000Z
-SUMMARY:Mass: Fourth Sunday of Advent
-UID:a9a13287f4bde01073240b5228169746@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Fourth Sunday of Advent
-DTEND:20261220T150000Z
-LOCATION:Oyster Bay
-DTSTART:20261220T140000Z
-SUMMARY:Mass: Fourth Sunday of Advent
-UID:a9a13287f4bde01073240b5228169746@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Fourth Sunday of Advent
-DTEND:20261220T163000Z
-LOCATION:Melville
-DTSTART:20261220T153000Z
-SUMMARY:Mass: Fourth Sunday of Advent
-UID:a9a13287f4bde01073240b5228169746@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Ember Friday Confessions
-DTEND:20261219T000000Z
-LOCATION:Oyster Bay
-DTSTART:20261218T230000Z
-SUMMARY:Confessions
-UID:0aec360c79bf0808c91b59c400edaa29@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Fourth Sunday of Advent
-DTEND:20261220T130000Z
-LOCATION:Oyster Bay
-DTSTART:20261220T120000Z
-SUMMARY:Mass: Fourth Sunday of Advent
-UID:a9a13287f4bde01073240b5228169746@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Workers needed to help decorate and clean St. Pius V Chapel for Christmas. Dinner provided.
+DESCRIPTION:Workers are needed to help decorate and clean St. Pius V Chapel for Christmas. Decorating will begin at 5:00pm\, and dinner will be provided.
 DTEND:20261222T010000Z
-LOCATION:St. Pius V Chapel
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
 DTSTART:20261221T220000Z
 SUMMARY:Chapel Decorating and Cleaning
 UID:4f10bf28b41e7a08504f101b07cd278d@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Annual Christmas concert and play. Tickets $10.00 per person. Doll raffle will be drawn.
-DTEND:20261219T203000Z
-LOCATION:St. Pius V School\, Melville
-DTSTART:20261219T190000Z
-SUMMARY:SPV School Christmas Performance
-UID:98c479a31f82f96bb1785e570bdcbfc8@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Ferial Day\, Ember Friday. Day of fast and complete abstinence.
-DTEND:20261218T170000Z
-LOCATION:Melville
-DTSTART:20261218T160000Z
-SUMMARY:Mass
-UID:64c2e137d22ab24e402211a312d512f7@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Ferial Day\, Vigil of St. Thomas (Anticipated)\, Ember Saturday. Day of fast and partial abstinence.
-DTEND:20261219T140000Z
+DESCRIPTION:Fourth Sunday of Advent Mass
+DTEND:20261220T150000Z
 LOCATION:Oyster Bay
-DTSTART:20261219T130000Z
-SUMMARY:Mass
-UID:7f556bc3e6ab5ed375da532060d4a090@stpiusvchapel.org
+DTSTART:20261220T140000Z
+SUMMARY:Sunday Mass
+UID:14527099715785242df0bbb655070c82@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Third Sunday of Advent. Second Oration: St. Lucy. Third Oration: Octave of the Immaculate Conception. Credo. Purple Vestments.
-DTEND:20261213T163000Z
+DESCRIPTION:Fourth Sunday of Advent Mass
+DTEND:20261220T140000Z
 LOCATION:Melville
-DTSTART:20261213T153000Z
-SUMMARY:Mass: Third Sunday of Advent
-UID:2acf7dd36d7baa59015266d14847efe0@stpiusvchapel.org
+DTSTART:20261220T130000Z
+SUMMARY:Sunday Mass
+UID:14527099715785242df0bbb655070c82@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Third Sunday of Advent. Second Oration: St. Lucy. Third Oration: Octave of the Immaculate Conception. Credo. Purple Vestments.
-DTEND:20261213T150000Z
+DESCRIPTION:Fourth Sunday of Advent Mass
+DTEND:20261220T163000Z
+LOCATION:Melville
+DTSTART:20261220T153000Z
+SUMMARY:Sunday Mass
+UID:14527099715785242df0bbb655070c82@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Fourth Sunday of Advent Mass
+DTEND:20261220T130000Z
 LOCATION:Oyster Bay
-DTSTART:20261213T140000Z
-SUMMARY:Mass: Third Sunday of Advent
-UID:2acf7dd36d7baa59015266d14847efe0@stpiusvchapel.org
+DTSTART:20261220T120000Z
+SUMMARY:Sunday Mass
+UID:14527099715785242df0bbb655070c82@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Saturday afternoon Confessions (No confessions at Oyster Bay)
-DTEND:20261219T223000Z
-LOCATION:Melville
-DTSTART:20261219T213000Z
+DESCRIPTION:Confessions tomorrow night at 6:00pm at Oyster Bay.
+DTEND:20261222T000000Z
+LOCATION:Oyster Bay
+DTSTART:20261221T230000Z
 SUMMARY:Confessions
-UID:02031e2c661dab9734dbfad4450a66dc@stpiusvchapel.org
+UID:f1e2f53ea37d0f9af75f101a23511f2e@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Third Sunday of Advent. Second Oration: St. Lucy. Third Oration: Octave of the Immaculate Conception. Credo. Purple Vestments.
-DTEND:20261213T140000Z
-LOCATION:Melville
-DTSTART:20261213T130000Z
-SUMMARY:Mass: Third Sunday of Advent
-UID:2acf7dd36d7baa59015266d14847efe0@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Third Sunday of Advent. Second Oration: St. Lucy. Third Oration: Octave of the Immaculate Conception. Credo. Purple Vestments.
-DTEND:20261213T130000Z
+DESCRIPTION:St. John\, ApEv Mass
+DTEND:20261227T130000Z
 LOCATION:Oyster Bay
-DTSTART:20261213T120000Z
-SUMMARY:Mass: Third Sunday of Advent
-UID:2acf7dd36d7baa59015266d14847efe0@stpiusvchapel.org
+DTSTART:20261227T120000Z
+SUMMARY:Sunday Mass
+UID:5eb3226baa5dcf06c88e96667b105ab8@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Altar boys and high school girls' choir practice for Midnight Mass after the 8:00am Mass.
+DESCRIPTION:St. John\, ApEv Mass
+DTEND:20261227T140000Z
+LOCATION:Melville
+DTSTART:20261227T130000Z
+SUMMARY:Sunday Mass
+UID:5eb3226baa5dcf06c88e96667b105ab8@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:St. John\, ApEv Mass
+DTEND:20261227T150000Z
+LOCATION:Oyster Bay
+DTSTART:20261227T140000Z
+SUMMARY:Sunday Mass
+UID:5eb3226baa5dcf06c88e96667b105ab8@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:St. John\, ApEv Mass
+DTEND:20261227T163000Z
+LOCATION:Melville
+DTSTART:20261227T153000Z
+SUMMARY:Sunday Mass
+UID:5eb3226baa5dcf06c88e96667b105ab8@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Feast ofalicumcision and a holy day of obligation.
+DTEND:20270101T140000Z
+LOCATION:Oyster Bay
+DTSTART:20270101T130000Z
+SUMMARY:Holy Day Mass: Feast of the Circumcision
+UID:98e4bf5be846cb3ce3840f1981453e65@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Feast of the Circumcision and a holy day of obligation.
+DTEND:20270101T150000Z
+LOCATION:Melville
+DTSTART:20270101T140000Z
+SUMMARY:Holy Day Mass: Feast of the Circumcision
+UID:98e4bf5be846cb3ce3840f1981453e65@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Feast of the Circumcision and a holy day of obligation.
+DTEND:20270101T160000Z
+LOCATION:Oyster Bay
+DTSTART:20270101T150000Z
+SUMMARY:Holy Day Mass: Feast of the Circumcision
+UID:98e4bf5be846cb3ce3840f1981453e65@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Carol Service followed by the procession to the manger and Midnight Mass.
+DTEND:20261225T050000Z
+LOCATION:Melville & Oyster Bay
+DTSTART:20261225T041500Z
+SUMMARY:Carol Service
+UID:0f053effbc1e6bf5c2547024d80a8989@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The next Adult Catechism Class will be tomorrow at 8:00pm.
+DTEND:20261222T020000Z
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+DTSTART:20261222T010000Z
+SUMMARY:Adult Catechism Class
+UID:44f14b8c602d365bdb6306884931ccdf@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Altar boys and the high school girls’ choir will practice for Midnight Mass after the 8:00am Mass.
 DTEND:20261223T150000Z
 LOCATION:Melville
-DTSTART:20261223T134500Z
-SUMMARY:Choir and Servers' Practice
-UID:47847bc22ff46c5c5cb7e66c806866ad@stpiusvchapel.org
+DTSTART:20261223T140000Z
+SUMMARY:Choir and Servers’ Practices
+UID:10e123b93fb337fc983a85be24f4479f@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Octave Day of the Immaculate Conception
-DTEND:20261215T170000Z
+DESCRIPTION:Vigil of the Nativity Mass
+DTEND:20261224T140000Z
 LOCATION:Melville
-DTSTART:20261215T160000Z
+DTSTART:20261224T130000Z
 SUMMARY:Mass
-UID:bd1a147cd9fb5a430c601a654ac85031@stpiusvchapel.org
+UID:e5fcc088cc9084bb13f540caa9085284@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Holy Hour and Confessions
-DTEND:20261218T050000Z
-LOCATION:Melville
-DTSTART:20261218T040000Z
-SUMMARY:Holy Hour & Confessions
-UID:129a02a47d11659ce5b2a782643f5388@stpiusvchapel.org
+DESCRIPTION:Normal Saturday morning Confessions at Oyster Bay.
+DTEND:20261226T153000Z
+LOCATION:Oyster Bay
+DTSTART:20261226T143000Z
+SUMMARY:Saturday Morning Confessions
+UID:b13dd49c3b8f12c0ed9e6949f01be7b8@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:A bus will be reserved for the trip to Washington\, D.C.\, for the Right-to-Life March.
@@ -162,19 +162,43 @@ SUMMARY:Right-to-Life March Bus Trip
 UID:cdb4915759988c38d47d5dcb06d4bee5@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Ferial Day
-DTEND:20261217T170000Z
-LOCATION:Melville
-DTSTART:20261217T160000Z
+DESCRIPTION:St. Stephen\, 1st Martyr Mass
+DTEND:20261226T150000Z
+LOCATION:Oyster Bay
+DTSTART:20261226T140000Z
 SUMMARY:Mass
-UID:c69325bf23a1c29fd065ddc1be78002c@stpiusvchapel.org
+UID:16c3349d3d6b2f90b8a64c127b67aa6a@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Within Octave
-DTEND:20261214T230000Z
+DESCRIPTION:Ferial Day Mass
+DTEND:20261223T140000Z
 LOCATION:Melville
-DTSTART:20261214T220000Z
-SUMMARY:Mass w/ devotions
-UID:4344c846eb08cf50563292c48ddbf3b7@stpiusvchapel.org
+DTSTART:20261223T130000Z
+SUMMARY:Mass
+UID:e4d1789c3a85abb5611780b87c787579@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Midnight Mass for Christmas Day.
+DTEND:20261225T060000Z
+LOCATION:Melville & Oyster Bay
+DTSTART:20261225T050000Z
+SUMMARY:Midnight Mass
+UID:3361ef533bcd07db8a86e48efdc40939@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Mass (St. Thomas. Ap)
+DTEND:20261221T170000Z
+LOCATION:Melville
+DTSTART:20261221T160000Z
+SUMMARY:Mass
+UID:69668ffbf73f721aa5ec1eccddc5d15a@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:St. Francis Xavier Cabrini\, V Mass
+DTEND:20261222T170000Z
+LOCATION:Melville
+DTSTART:20261222T160000Z
+SUMMARY:Mass
+UID:b37f945337730118bc28b650386b3f9d@stpiusvchapel.org
 END:VEVENT
 END:VCALENDAR
