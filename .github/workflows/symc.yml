@@ -1,14 +1,10 @@
 name: Sync Church Bulletin
-
 on:
   schedule:
-    # Runs every day at 12:00 UTC (7:00 AM EST / 8:00 AM EDT)
     - cron: '0 12 * * *'
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   build:
     runs-on: ubuntu-latest
