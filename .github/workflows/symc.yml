@@ -1,7 +1,8 @@
 name: Sync Church Bulletin
 on:
   schedule:
-    - cron: '0 12 * * 0'
+    # Runs every day at 12:00 UTC (7:00 AM EST / 8:00 AM EDT)
+    - cron: '0 12 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,10 +19,13 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python update_calendar.py
-      - name: Commit updated ICS file
+           - name: Commit and push changes
         run: |
           git config user.name "github-actions"
-          git config user.email "actions@github.com"
+          git config user.email "github-actions@github.com"
           git add bulletin.ics
-          git diff --quiet && git diff --staged --quiet || git commit -m "Update weekly bulletin"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "Update weekly bulletin"
+            git pull --rebase -X ours origin main
+            git push origin main
+          fi
