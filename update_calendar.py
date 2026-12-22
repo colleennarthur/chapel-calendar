@@ -43,11 +43,12 @@ def get_bulletin_media(page_url):
 def extract_events(media_parts):
     client = genai.Client(api_key=GEMINI_API_KEY)
     prompt = """
-    Extract all scheduled events, special Masses, devotions, meetings, and announcements with dates from this church bulletin.
+    Extract all scheduled events, Masses, devotions, meetings, liturgical days, saints of the day, feast days, Ember days, fast/abstinence days, and announcements with dates from this church bulletin.
     Return ONLY a raw JSON array of objects (no markdown formatting) using this exact structure:
     [
       {
         "title": "Event Name",
+        "all_day": false,
         "start": "YYYY-MM-DDTHH:MM:SS-05:00",
         "end": "YYYY-MM-DDTHH:MM:SS-05:00",
         "location": "St. Pius V Chapel, 8 Pond Place, Oyster Bay Cove, NY 11771",
@@ -55,10 +56,11 @@ def extract_events(media_parts):
       }
     ]
     Rules:
-    - Use America/New_York offset (-05:00 for EST, -04:00 for EDT).
-    - Ensure the end time is always strictly after the start time.
-    - If an event has no end time listed, set the end time to 1 hour after the start time.
-    - If an event is all-day (no specific time), use "YYYY-MM-DDT09:00:00-05:00" to "YYYY-MM-DDT10:00:00-05:00".
+    - Set "all_day": true for Ember days, days of fast or abstinence, liturgical days, feast days, holy days (e.g., Christmas), saints of the day, and any announcement without a specific time.
+    - When "all_day" is true, set "start" and "end" to "YYYY-MM-DD" (same date for single-day observances).
+    - When "all_day" is false (timed events such as Masses, confessions, devotions, meetings), use America/New_York offset (-05:00 for EST, -04:00 for EDT).
+    - Ensure the end time is always strictly after the start time for timed events.
+    - If a timed event has no end time listed, set the end time to 1 hour after the start time.
     """
     response = client.models.generate_content(
         model="gemini-3.5-flash-lite",
@@ -74,13 +76,20 @@ def build_ics(events_data, output_path):
     for item in events_data:
         event = Event()
         event.name = item["title"]
-        event.begin = item["start"]
-        try:
-            event.end = item["end"]
-            if event.end <= event.begin:
+        is_all_day = item.get("all_day", False) or ("T" not in item["start"])
+        
+        if is_all_day:
+            event.begin = item["start"][:10]
+            event.make_all_day()
+        else:
+            event.begin = item["start"]
+            try:
+                event.end = item["end"]
+                if event.end <= event.begin:
+                    event.end = event.begin + timedelta(hours=1)
+            except Exception:
                 event.end = event.begin + timedelta(hours=1)
-        except Exception:
-            event.end = event.begin + timedelta(hours=1)
+                
         event.location = item.get("location", "8 Pond Place, Oyster Bay Cove, NY 11771")
         event.description = item.get("description", "")
         uid_seed = f"{item['title']}-{item['start'][:10]}"
