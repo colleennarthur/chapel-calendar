@@ -8,7 +8,7 @@ from google import genai
 from google.genai import types
 from ics import Calendar, Event
 
-BULLETIN_PAGE_URL = "https://stpiusvchapel.org/bulletin/"
+BULLETIN_PAGE_URL = "https://stpiusvchapel.org" + "/bulletin/"
 OUTPUT_ICS_FILE = "bulletin.ics"
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 
@@ -44,7 +44,7 @@ def extract_events(media_parts):
     client = genai.Client(api_key=GEMINI_API_KEY)
     prompt = """
     Extract all scheduled events, Masses, devotions, meetings, liturgical days, saints of the day, feast days, Ember days, fast/abstinence days, and announcements with dates from this church bulletin.
-    Return ONLY a raw JSON array of objects (no markdown formatting) using this exact structure:
+    Return ONLY a raw JSON array of objects using this exact structure:
     [
       {
         "title": "Event Name",
@@ -64,7 +64,10 @@ def extract_events(media_parts):
     """
     response = client.models.generate_content(
         model="gemini-2.5-flash",
-        contents=media_parts + [prompt]
+        contents=media_parts + [prompt],
+        config=types.GenerateContentConfig(
+            response_mime_type="application/json"
+        )
     )
     raw_text = response.text.strip()
     if raw_text.startswith("```"):
