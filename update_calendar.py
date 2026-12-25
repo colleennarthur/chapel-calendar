@@ -8,7 +8,7 @@ from google import genai
 from google.genai import types
 from ics import Calendar, Event
 
-BULLETIN_PAGE_URL = "https://stpiusvchapel.org" + "/bulletin/"
+BULLETIN_PAGE_URL = "https://stpiusvchapel.org"
 OUTPUT_ICS_FILE = "bulletin.ics"
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 
@@ -63,7 +63,7 @@ def extract_events(media_parts):
     - If a timed event has no end time listed, set the end time to 1 hour after the start time.
     """
     response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
+        model="gemini-2.5-flash",
         contents=media_parts + [prompt]
     )
     raw_text = response.text.strip()
@@ -92,9 +92,12 @@ def build_ics(events_data, output_path):
                 
         event.location = item.get("location", "8 Pond Place, Oyster Bay Cove, NY 11771")
         event.description = item.get("description", "")
-        uid_seed = f"{item['title']}-{item['start'][:10]}"
+        
+        # Include full start timestamp and location so same-day Masses never share a UID
+        uid_seed = f"{item['title']}-{event.location}-{item['start']}"
         event.uid = hashlib.md5(uid_seed.encode()).hexdigest() + "@stpiusvchapel.org"
         cal.events.add(event)
+        
     with open(output_path, "w", encoding="utf-8") as f:
         f.writelines(cal.serialize_iter())
 
