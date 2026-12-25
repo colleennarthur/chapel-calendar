@@ -63,7 +63,7 @@ def extract_events(media_parts):
     - If a timed event has no end time listed, set the end time to 1 hour after the start time.
     """
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=media_parts + [prompt],
         config=types.GenerateContentConfig(
             response_mime_type="application/json"
