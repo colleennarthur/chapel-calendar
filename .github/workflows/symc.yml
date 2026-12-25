@@ -1,23 +1,31 @@
 name: Sync Church Bulletin
+
 on:
   schedule:
     - cron: '0 12 * * *'
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install requests google-genai ics
+
+      - name: Install dependencies
+        run: pip install requests google-genai ics
+
       - name: Run script
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python update_calendar.py
+
       - name: Commit and push changes
         run: |
           git config user.name "github-actions"
@@ -25,6 +33,6 @@ jobs:
           git add bulletin.ics
           if ! git diff --staged --quiet; then
             git commit -m "Update weekly bulletin"
-            git pull --rebase -X ours origin main
+            git pull --rebase -X theirs origin main
             git push origin main
           fi
