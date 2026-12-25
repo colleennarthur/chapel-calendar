@@ -8,7 +8,7 @@ from google import genai
 from google.genai import types
 from ics import Calendar, Event
 
-BULLETIN_PAGE_URL = "https://stpiusvchapel.org"
+BULLETIN_PAGE_URL = "https://stpiusvchapel.org/bulletin/"
 OUTPUT_ICS_FILE = "bulletin.ics"
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 
