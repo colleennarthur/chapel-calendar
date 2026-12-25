@@ -10,6 +10,21 @@ SUMMARY:Adult Catechism Class
 UID:012dfae12171bdec11c582a83c6687df@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261225
+DESCRIPTION:Christmas Day\, St. Anastasia\, M\, Holy Day. Friday abstinence dispensed.
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+SUMMARY:CHRISTMAS DAY - Holy Day
+UID:f76446e0b5f1fa543b11535088c64a0d@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:There will be the normal Saturday morning Confessions at Oyster Bay.
+DTEND:20261226T154500Z
+LOCATION:Oyster Bay
+DTSTART:20261226T144500Z
+SUMMARY:Confessions (Oyster Bay)
+UID:2bf19800e941e7dc7b5eba5d9b0c68ab@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261226
 DESCRIPTION:St. Stephen\, 1st Martyr\, Within the Octave
 LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
@@ -17,64 +32,87 @@ SUMMARY:St. Stephen\, 1st Martyr / Within the Octave
 UID:47216c1e866c8f1a0595f79a6d1ba8b1@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Workers are needed to help decorate and clean St. Pius V Chapel for Christmas tomorrow\, December 21. Decorating will begin at 5:00pm\, and dinner will be provided.
-DTEND:20261222T010000Z
-LOCATION:St. Pius V Chapel
-DTSTART:20261221T220000Z
-SUMMARY:Chapel Decorating and Cleaning
-UID:52ed74757f2b7312439604ef912a2f16@stpiusvchapel.org
+DTSTART;VALUE=DATE:20261220
+DESCRIPTION:The banns of marriage are announced for the first time for Thomas Kearns and Amanda Kastel.
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+SUMMARY:Banns of Marriage - Thomas Kearns and Amanda Kastel
+UID:08e0e517d1003a3040f6728d0bf68548@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Mass will be at 10:00am in Oyster Bay.
-DTEND:20270101T160000Z
-LOCATION:Oyster Bay
-DTSTART:20270101T150000Z
-SUMMARY:Holy Day Mass in Oyster Bay
-UID:c86a3600ffacca5f77429bc1e2b6b278@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:This Wednesday\, December 23\, after the 8:00am Mass in Melville\, the altar boys and the high school girls’ choir will practice for Midnight Mass.
+DESCRIPTION:This Wednesday\, December 23\, after the 8:00am Mass in Melville\, the altar boys and the high school girls' choir will practice for Midnight Mass.
 DTEND:20261223T150000Z
 LOCATION:Melville
 DTSTART:20261223T134500Z
-SUMMARY:Choir and Servers’ Practices
-UID:31d0d35bd7f8291ed27d4c36aff3bc28@stpiusvchapel.org
+SUMMARY:Choir and Servers' Practice
+UID:f54944d412a0b0f420c1be992dee6b78@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270110
+DESCRIPTION:Classes will resume on January 10.
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+SUMMARY:Sunday Catechism Resumption
+UID:7c2c3a71f9d297f6ee70f836fab5e7ca@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Mass will be at 8:00am in Oyster Bay
+DTEND:20270101T140000Z
+LOCATION:Oyster Bay
+DTSTART:20270101T130000Z
+SUMMARY:Holy Day Mass (Oyster Bay)
+UID:de0e14557c118add31ed5cb2f326e4ed@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Mass tomorrow will be at 11:00am in Melville.
+DTEND:20261221T170000Z
+LOCATION:Melville
+DTSTART:20261221T160000Z
+SUMMARY:Mass (Melville)
+UID:9df7e70d1ec58a7449a7bb1c3d9385fb@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270103
-DESCRIPTION:Sunday Catechism classes are cancelled. Classes will resume on January 10.
+DESCRIPTION:Sunday Catechism classes are cancelled for January 3. Classes will resume on January 10.
 LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
 SUMMARY:Sunday Catechism Cancellation
 UID:9b27e1b2e46a26c9be1157be16f26a4d@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DESCRIPTION:Christmas Day\, St Anastasia\, M\, Holy Day. Friday abstinence is dispensed this year.
-LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
-SUMMARY:Christmas Day / St. Anastasia\, M / Holy Day
-UID:e3912c4f5938afce5c5d0cbb8c60b9c0@stpiusvchapel.org
+DESCRIPTION:Mass will be at 10:00am in Oyster Bay
+DTEND:20270101T160000Z
+LOCATION:Oyster Bay
+DTSTART:20270101T150000Z
+SUMMARY:Holy Day Mass (Oyster Bay)
+UID:b6a8dbfb926431c7d0be055f7162192c@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:11:00am Mass (Melville)
-DTEND:20261222T170000Z
+DESCRIPTION:Mass will be at 9:00am in Melville
+DTEND:20270101T150000Z
 LOCATION:Melville
-DTSTART:20261222T160000Z
-SUMMARY:Mass in Melville
-UID:f0ff79176c85eba85c40871057d7de32@stpiusvchapel.org
+DTSTART:20270101T140000Z
+SUMMARY:Holy Day Mass (Melville)
+UID:a4882cbfb80971d5511412f9f61f63a5@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270110
-DESCRIPTION:Sunday Catechism classes resume on January 10.
-LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
-SUMMARY:Sunday Catechism Resumes
-UID:69c30c2fd0ca0d63f0fa748d73cac685@stpiusvchapel.org
+DESCRIPTION:The morning Masses at both locations will be at 9:30am.
+DTEND:20261225T153000Z
+LOCATION:Melville & Oyster Bay
+DTSTART:20261225T143000Z
+SUMMARY:Christmas Morning Mass
+UID:d6a995eea4fc85846ef91074814883a5@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261221
-DESCRIPTION:Feast of St. Thomas\, Ap
+DESCRIPTION:Saint of the day: St. Thomas\, Ap
 LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
 SUMMARY:St. Thomas\, Ap
 UID:97ac2c14269eda7d5271f476c3fc62f1@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270101
+DESCRIPTION:Friday\, January 1st\, is the Feast of the Circumcision and a holy day of obligation.
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+SUMMARY:Feast of the Circumcision - Holy Day of Obligation
+UID:e82b1e62e7a16e71080dba1aea6e982a@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261223
@@ -82,6 +120,14 @@ DESCRIPTION:Ferial Day
 LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
 SUMMARY:Ferial Day
 UID:0094d819170b32dcbb6d860f33355ea0@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:8:00am Mass (Melville)
+DTEND:20261224T140000Z
+LOCATION:Melville
+DTSTART:20261224T130000Z
+SUMMARY:Mass (Melville)
+UID:ba7e824ce4afc9fdd307b48cebf5138a@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:A Carol Service will begin at 11:15pm at both locations\, followed by the procession to the manger and Midnight Mass.
@@ -100,15 +146,15 @@ SUMMARY:Sunday Mass - Melville
 UID:d1572c36b7105b46b2746435cc4fb752@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Midnight Mass will be in both Oyster Bay and Melville.
-DTEND:20261225T060000Z
-LOCATION:Melville & Oyster Bay
-DTSTART:20261225T050000Z
-SUMMARY:Christmas Day - Midnight Mass
-UID:169caac447a788253837da5c34067d5b@stpiusvchapel.org
+DESCRIPTION:There will be Confessions tomorrow night at 6:00pm at Oyster Bay.
+DTEND:20261222T000000Z
+LOCATION:Oyster Bay
+DTSTART:20261221T230000Z
+SUMMARY:Confessions (Oyster Bay)
+UID:77c7a7fac727a29caa4c6a2f4d2ac774@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:10:30am Mass (Melville)
+DESCRIPTION:Sunday Mass at Melville
 DTEND:20261227T163000Z
 LOCATION:Melville
 DTSTART:20261227T153000Z
@@ -117,7 +163,7 @@ UID:70e7628a07284c2e58925bcfe1b82bf6@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261227
-DESCRIPTION:St. John\, ApEv\, Within the Octave. Sunday Catechism classes are cancelled.
+DESCRIPTION:St. John\, ApEv\, Within the Octave
 LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
 SUMMARY:St. John\, ApEv / Within the Octave
 UID:9a14049ac8607477308224b98836aed6@stpiusvchapel.org
@@ -139,15 +185,7 @@ SUMMARY:Sunday Mass - Oyster Bay
 UID:68800e6fe487a147e1d5196e4fa6eb8b@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Mass on Wednesday will be in Melville at 8:00am.
-DTEND:20261223T140000Z
-LOCATION:Melville
-DTSTART:20261223T130000Z
-SUMMARY:Mass in Melville
-UID:1be6ef0702cd72abf53892384d65cea9@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:9:00am Mass (Oyster Bay)
+DESCRIPTION:Sunday Mass at Oyster Bay
 DTEND:20261227T150000Z
 LOCATION:Oyster Bay
 DTSTART:20261227T140000Z
@@ -155,28 +193,19 @@ SUMMARY:Sunday Mass - Oyster Bay
 UID:f5f09d481f94f19ab377db045314f850@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Confessions at Oyster Bay
-DTEND:20261226T153000Z
-LOCATION:Oyster Bay
-DTSTART:20261226T144500Z
-SUMMARY:Saturday Confessions
-UID:021066f079dd076c17db4fe190e6e14f@stpiusvchapel.org
+DTSTART;VALUE=DATE:20261224
+DESCRIPTION:Vigil of the Nativity. It is a day of fast and complete abstinence.
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+SUMMARY:Vigil of the Nativity / Fast Day
+UID:6f592575d89126c35eb4c5cb37e63df0@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:8:00am Mass (Melville)
-DTEND:20261224T140000Z
-LOCATION:Melville
-DTSTART:20261224T130000Z
-SUMMARY:Mass in Melville
-UID:e946be6bbf928c313f1b0c6bd620dd78@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Mass will be at 8:00am in Oyster Bay.
-DTEND:20270101T140000Z
+DESCRIPTION:9:00am Mass (Oyster Bay)
+DTEND:20261226T150000Z
 LOCATION:Oyster Bay
-DTSTART:20270101T130000Z
-SUMMARY:Holy Day Mass in Oyster Bay
-UID:8e70fae2b8008ead2ebe6340e6aba9ed@stpiusvchapel.org
+DTSTART:20261226T140000Z
+SUMMARY:Mass (Oyster Bay)
+UID:0d81a8a9e1d3664a4febf46b3a312ee9@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Sunday Mass at Melville
@@ -187,42 +216,27 @@ SUMMARY:Sunday Mass - Melville
 UID:0ef329f80cfe18d842e0130ab4864c14@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Mass tomorrow will be at 11:00am in Melville. There is no 5:00pm Mass tomorrow.
-DTEND:20261221T170000Z
+DESCRIPTION:11:00am Mass (Melville)
+DTEND:20261222T170000Z
 LOCATION:Melville
-DTSTART:20261221T160000Z
-SUMMARY:Mass in Melville
-UID:56ef305ee77b50a11262bd48f1e05396@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:The morning Masses at both locations will be at 9:30am.
-DTEND:20261225T153000Z
-LOCATION:Melville & Oyster Bay
-DTSTART:20261225T143000Z
-SUMMARY:Christmas Day Morning Masses
-UID:2c2ad913ea27523cb6e719337568e764@stpiusvchapel.org
+DTSTART:20261222T160000Z
+SUMMARY:Mass (Melville)
+UID:e6ee9dab86dee4db4e144a3e7234a99a@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261222
-DESCRIPTION:Feast of St. Francis Xavier Cabrini\, V
+DESCRIPTION:Saint of the day: St. Francis Xavier Cabrini\, V
 LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
 SUMMARY:St. Francis Xavier Cabrini\, V
 UID:cb297681a18531a843162c03f1e7e74c@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:8:00am Mass (Melville)
+DESCRIPTION:Sunday Mass at Melville
 DTEND:20261227T140000Z
 LOCATION:Melville
 DTSTART:20261227T130000Z
 SUMMARY:Sunday Mass - Melville
 UID:34a27bd67945c86565e4b6cf6d1b78cd@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270101
-DESCRIPTION:Friday\, January 1st\, is the Feast of the Circumcision and a holy day of obligation.
-LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
-SUMMARY:Feast of the Circumcision
-UID:c99bff602061b41e954b949b9f532de4@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270122
@@ -232,13 +246,6 @@ SUMMARY:Right-to-Life March Trip
 UID:ce5e89cb986245b74dd95e62dae07ec1@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DESCRIPTION:Vigil of the Nativity. It is a day of fast and complete abstinence.
-LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
-SUMMARY:Vigil of the Nativity
-UID:e09a3f09c5d8e522bc5c540c303bb7cf@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261220
 DESCRIPTION:Mass: Fourth Sunday of Advent. Creed. Preface of the Holy Trinity. Second Oration: Of the BVM. Third Oration: Against the persecutors of the church. Purple Vestments.
 LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
@@ -246,12 +253,12 @@ SUMMARY:Fourth Sunday of Advent
 UID:3392945764c9a00689a8b9c891c4f6e8@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:There will be Confessions tomorrow night at 6:00pm at Oyster Bay.
-DTEND:20261222T000000Z
-LOCATION:Oyster Bay
-DTSTART:20261221T230000Z
-SUMMARY:Confessions at Oyster Bay
-UID:36eaba7eaa8416302c81c7648aeeb8bb@stpiusvchapel.org
+DESCRIPTION:Workers are needed to help decorate and clean St. Pius V Chapel for Christmas tomorrow\, December 21. Decorating will begin at 5:00pm\, and dinner will be provided.
+DTEND:20261222T010000Z
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+DTSTART:20261221T220000Z
+SUMMARY:Chapel Decorating and Cleaning
+UID:6163d6ce521d612c2fe7687639abcee2@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261227
@@ -261,27 +268,27 @@ SUMMARY:Sunday Catechism Cancellation
 UID:5b931894b21e137dd2cafa601df15df8@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Mass will be at 9:00am in Melville.
-DTEND:20270101T150000Z
-LOCATION:Melville
-DTSTART:20270101T140000Z
-SUMMARY:Holy Day Mass in Melville
-UID:f0badf2f9e3a346a4736f3889dceb0b6@stpiusvchapel.org
+DESCRIPTION:Midnight Mass will be in both Oyster Bay and Melville.
+DTEND:20261225T060000Z
+LOCATION:Melville & Oyster Bay
+DTSTART:20261225T050000Z
+SUMMARY:Midnight Mass
+UID:c7e70c682ad443e9e8f16eb61e8bfe2b@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:9:00am Mass (Oyster Bay)
-DTEND:20261226T150000Z
-LOCATION:Oyster Bay
-DTSTART:20261226T140000Z
-SUMMARY:Mass at Oyster Bay
-UID:8ee7c556d0e809b2e8992c9ddcd752f0@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:7:00am Mass (Oyster Bay)
+DESCRIPTION:Sunday Mass at Oyster Bay
 DTEND:20261227T130000Z
 LOCATION:Oyster Bay
 DTSTART:20261227T120000Z
 SUMMARY:Sunday Mass - Oyster Bay
 UID:5e4f7c6dbb6061a9104f0bc5d8bb78b6@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Mass on Wednesday will be in Melville at 8:00am.
+DTEND:20261223T140000Z
+LOCATION:Melville
+DTSTART:20261223T130000Z
+SUMMARY:Mass (Melville)
+UID:e0d340dda916764568d10cbd0819966f@stpiusvchapel.org
 END:VEVENT
 END:VCALENDAR
