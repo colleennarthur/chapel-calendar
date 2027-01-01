@@ -2,15 +2,14 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Mass for the Feast of the Circumcision.
-DTEND:20270101T140000Z
-LOCATION:Oyster Bay
-DTSTART:20270101T130000Z
-SUMMARY:Holy Day Mass at Oyster Bay
-UID:71311b80c063d66747bc76e1c2c51dc7@stpiusvchapel.org
+DTSTART;VALUE=DATE:20270103
+DESCRIPTION:Next Sunday is Vocation Sunday. Please remember to offer your Mass and Holy Communion for more vocations to the priesthood and religious life.
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+SUMMARY:Vocation Sunday
+UID:e463557a22b099ba38499b4699ce0a95@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Altar servers: Luca Papa/Luke Pohalski.
+DESCRIPTION:Sunday Mass at Melville. Altar boys: Luca Papa/Luke Pohalski.
 DTEND:20270103T140000Z
 LOCATION:Melville
 DTSTART:20270103T130000Z
@@ -18,82 +17,83 @@ SUMMARY:Mass at Melville
 UID:eb24e21c8f0c83314a3ce8e7fcba24c9@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:11:00pm Holy Hour (Melville) and Confessions.
-DTEND:20270101T050000Z
-LOCATION:Melville
-DTSTART:20270101T040000Z
-SUMMARY:Holy Hour and Confessions
-UID:804519f2ddd47c56ac35b7f3e7b6966d@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270103
-DESCRIPTION:Feast of the Holy Name of Jesus and Octave Day of St. John. Special blessing for children after Mass.
-LOCATION:Saint John the Evangelist
-SUMMARY:Most Holy Name of Jesus\, Octave Day of St. John\, ApEv
-UID:295895c799a93335c6a28c62d16047af@stpiusvchapel.org
+DESCRIPTION:Sunday\, January 3\, is the Feast of the Holy Name of Jesus. There will be special blessing for children which will be given after Mass at the communion rail.
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+SUMMARY:Blessing of Children
+UID:f587902bcc4b09545ccd14e7b488e9fe@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261229
-DESCRIPTION:Liturgical day: St. Thomas of Canterbury\, BpM Within the Octave. No Scheduled Mass.
-LOCATION:Saint John the Evangelist
-SUMMARY:St. Thomas of Canterbury\, BpM Within the Octave
-UID:9d2fee84931684866b52e202937fd546@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270102
-DESCRIPTION:Liturgical day: Octave Day of St. Stephen\, 1st Martyr\, First Saturday.
-LOCATION:Saint John the Evangelist
-SUMMARY:Octave Day of St. Stephen\, 1st Martyr\, First Saturday
-UID:87e1f30ee963706d4b3ed8232d8550b7@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Sunday Mass schedule at Oyster Bay
-DTEND:20261227T150000Z
-LOCATION:Oyster Bay
-DTSTART:20261227T140000Z
-SUMMARY:Sunday Mass at Oyster Bay
-UID:679317b8f92228b30bd5838ab47435b8@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Mass for the Feast of the Circumcision.
-DTEND:20270101T160000Z
-LOCATION:Oyster Bay
-DTSTART:20270101T150000Z
-SUMMARY:Holy Day Mass at Oyster Bay
-UID:a9156ff299d848dba5cce51654a21cbc@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Sunday Mass schedule at Melville
-DTEND:20261227T163000Z
+DESCRIPTION:Holy Hour followed by confessions.
+DTEND:20270102T000000Z
 LOCATION:Melville
-DTSTART:20261227T153000Z
-SUMMARY:Sunday Mass at Melville
-UID:326c280c6486700a800060c7ad5ab920@stpiusvchapel.org
+DTSTART:20270101T230000Z
+SUMMARY:Holy Hour with Confessions (Melville)
+UID:5fba9a4212b034774091b7d10dc16dcd@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Sunday Mass Schedule at Melville
+DTEND:20261227T140000Z
+LOCATION:Melville
+DTSTART:20261227T130000Z
+SUMMARY:Mass at Melville
+UID:e7542767f467d2855f46eef362695b73@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261231
-DESCRIPTION:Liturgical day: St. Sylvester I\, PC.
-LOCATION:Saint John the Evangelist
+DESCRIPTION:St. Sylvester I\, PC.
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
 SUMMARY:St. Sylvester I\, PC
-UID:505d8cbb776768c18400069233128d15@stpiusvchapel.org
+UID:4aff605bbdfe4f551e8ae372f0c504a7@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Mass in Melville for the Feast of the Circumcision.
-DTEND:20270101T230000Z
+DESCRIPTION:Saturday afternoon confessions moved to Melville.
+DTEND:20270102T230000Z
 LOCATION:Melville
-DTSTART:20270101T220000Z
-SUMMARY:Holy Day Mass at Melville
-UID:3197e6d2a1afe6250faa3b65b14fd07a@stpiusvchapel.org
+DTSTART:20270102T220000Z
+SUMMARY:Saturday Afternoon Confessions (Melville)
+UID:c0481d18f68af252966d86d043874384@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261227
-DESCRIPTION:Mass: St. John. (Sunday within the Octave of Christmas). Creed. Preface of the Nativity. Second Oration: Octave of the Nativity. White vestments.
-LOCATION:Saint John the Evangelist / Oyster Bay & Melville
-SUMMARY:Sunday within the Octave of Christmas
-UID:648f84706695e7d4c6e35a8fe97b8c2b@stpiusvchapel.org
+DTSTART;VALUE=DATE:20270101
+DESCRIPTION:Circumcision of Our Lord\, First Friday\, Holy Day.
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+SUMMARY:Feast of the Circumcision / Holy Day of Obligation
+UID:ccc86aee364d86e74fbdfede6e328c9d@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Altar servers: Charles Reitzel/Michael Johnston.
+DESCRIPTION:Holy Day Mass
+DTEND:20270101T140000Z
+LOCATION:Oyster Bay
+DTSTART:20270101T130000Z
+SUMMARY:Mass at Oyster Bay
+UID:65ab55d75495160e80646f5c90255a03@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Holy Hour w/ Confessions
+DTEND:20270102T230000Z
+LOCATION:Melville
+DTSTART:20270102T220000Z
+SUMMARY:Holy Hour with Confessions (Melville)
+UID:3ea9078fd6d8559ce6cb85b0b27fe8b2@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Sunday Mass Schedule at Oyster Bay
+DTEND:20261227T130000Z
+LOCATION:Oyster Bay
+DTSTART:20261227T120000Z
+SUMMARY:Mass at Oyster Bay
+UID:9cf3d3690f2dfb41ea7c2b4077f4ac87@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261229
+DESCRIPTION:St. Thomas of Canterbury\, BpM\, Within the Octave. No Scheduled Mass.
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+SUMMARY:St. Thomas of Canterbury\, BpM
+UID:615d13d485ec9b563afbd4be960de3a2@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Sunday Mass at Melville. Altar boys: Charles Reitzel/Michael Johnston.
 DTEND:20270103T163000Z
 LOCATION:Melville
 DTSTART:20270103T153000Z
@@ -101,60 +101,23 @@ SUMMARY:Mass at Melville
 UID:2aba0ed287e568a22c6fc158d21bcac7@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Confessions available at Oyster Bay.
-DTEND:20270101T160000Z
+DESCRIPTION:Sunday Mass Schedule at Oyster Bay
+DTEND:20261227T150000Z
 LOCATION:Oyster Bay
-DTSTART:20270101T150000Z
-SUMMARY:Confessions at Oyster Bay
-UID:fdae4d4cf030612c0526413141a7bfeb@stpiusvchapel.org
+DTSTART:20261227T140000Z
+SUMMARY:Mass at Oyster Bay
+UID:964d0919169af590119001179bfbefd9@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Holy Hour with Confessions following Mass in Melville.
-DTEND:20270102T000000Z
+DESCRIPTION:Holy Day Mass in Melville
+DTEND:20270101T230000Z
 LOCATION:Melville
-DTSTART:20270101T230000Z
-SUMMARY:Holy Hour with Confessions
-UID:3f00682cef0efe4a879d3c09068ef01a@stpiusvchapel.org
+DTSTART:20270101T220000Z
+SUMMARY:Mass at Melville
+UID:8cdf3d7db4da7a5a975d344745df2241@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261228
-DESCRIPTION:Liturgical day: The Holy Innocents\, Mm Within the Octave. No Scheduled Mass.
-LOCATION:Saint John the Evangelist
-SUMMARY:The Holy Innocents\, Mm Within the Octave
-UID:34c5b7a7fa52028f197037620f5bfab1@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270101
-DESCRIPTION:Feast of the Circumcision\, First Friday\, Holy Day of Obligation. Masses at 8:00 and 10:00am at Oyster Bay. Mass in Melville at 5:00pm followed by Holy Hour with Confessions. No All Night Adoration.
-LOCATION:Saint John the Evangelist
-SUMMARY:Circumcision of Our Lord\, First Friday\, Holy Day
-UID:2d91666dd11b89dd88506ea27369863d@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261230
-DESCRIPTION:Liturgical day: Sunday within the Octave of Christmas. No Scheduled Mass.
-LOCATION:Saint John the Evangelist
-SUMMARY:Sunday within the Octave of Christmas
-UID:959c29079307ea4626a5174808cb9fbf@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Saturday afternoon Confessions moved to Melville at 5:00pm.
-DTEND:20270102T230000Z
-LOCATION:Melville
-DTSTART:20270102T220000Z
-SUMMARY:Holy Hour with Confessions
-UID:a5a77696e11c6d39c3ddedd28ebc91f4@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Sunday Mass schedule at Melville
-DTEND:20261227T140000Z
-LOCATION:Melville
-DTSTART:20261227T130000Z
-SUMMARY:Sunday Mass at Melville
-UID:91059933fafe8f6900a77f32b5606757@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Altar servers: Edward Kos/Declan Jensen.
+DESCRIPTION:Sunday Mass at Oyster Bay. Altar boys: Edward Kos/Declan Jensen.
 DTEND:20270103T150000Z
 LOCATION:Oyster Bay
 DTSTART:20270103T140000Z
@@ -162,7 +125,22 @@ SUMMARY:Mass at Oyster Bay
 UID:01b83df3faef439e25f83f34a96c63a1@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Morning Mass at Oyster Bay.
+DESCRIPTION:Holy Hour with Confessions
+DTEND:20270101T050000Z
+LOCATION:Melville
+DTSTART:20270101T040000Z
+SUMMARY:Holy Hour (Melville)
+UID:a869b87d7f135b112f1ff591852d6461@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270103
+DESCRIPTION:Most Holy Name of Jesus\, Octave Day of St. John\, ApEv. Sunday\, January 3\, is the Feast of the Holy Name of Jesus.
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+SUMMARY:Most Holy Name of Jesus / Octave Day of St. John\, ApEv
+UID:9ce4b722d0fc6bd750cce246247e76fa@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Morning Mass
 DTEND:20270102T140000Z
 LOCATION:Oyster Bay
 DTSTART:20270102T130000Z
@@ -170,7 +148,21 @@ SUMMARY:Mass at Oyster Bay
 UID:28eb0e896e6d31df6d8020b1dff48065@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Altar servers: Austin Lopez/Desmond Skelly.
+DTSTART;VALUE=DATE:20261228
+DESCRIPTION:The Holy Innocents\, Mm\, Within the Octave. No Scheduled Mass.
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+SUMMARY:The Holy Innocents\, Mm
+UID:5c2a679be353b4a8d862272d805589de@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261227
+DESCRIPTION:Mass: St. John. (Sunday within the Octave of Christmas). Creed. Preface of the Nativity. Second Oration: Octave of the Nativity. White vestments.
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+SUMMARY:Sunday within the Octave of Christmas
+UID:acc00900641c4fa8b02de3567e68a340@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Sunday Mass at Oyster Bay. Altar boys: Austin Lopez/Desmond Skelly.
 DTEND:20270103T130000Z
 LOCATION:Oyster Bay
 DTSTART:20270103T120000Z
@@ -178,26 +170,33 @@ SUMMARY:Mass at Oyster Bay
 UID:fc9f0c07510684cd197c723f2c989839@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Sunday Mass schedule at Oyster Bay
-DTEND:20261227T130000Z
+DTSTART;VALUE=DATE:20261230
+DESCRIPTION:Sunday within the Octave of Christmas. No Scheduled Mass.
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+SUMMARY:Sunday within the Octave of Christmas
+UID:b6b2ff579e3efdb16e5e75fde373afb4@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Holy Day Mass
+DTEND:20270101T160000Z
 LOCATION:Oyster Bay
-DTSTART:20261227T120000Z
-SUMMARY:Sunday Mass at Oyster Bay
-UID:0967a793ae41d16603705359e43dc95a@stpiusvchapel.org
+DTSTART:20270101T150000Z
+SUMMARY:Mass at Oyster Bay
+UID:44016b63ce21cb4c2fe17bc5679c71b2@stpiusvchapel.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Saturday afternoon confessions\, moved to Melville at 5:00pm.
-DTEND:20270102T140000Z
+DTSTART;VALUE=DATE:20270102
+DESCRIPTION:Octave Day of St. Stephen\, 1st Martyr\, First Saturday.
+LOCATION:St. Pius V Chapel\, 8 Pond Place\, Oyster Bay Cove\, NY 11771
+SUMMARY:Octave Day of St. Stephen\, 1st Martyr / First Saturday
+UID:6e5ed1be0067d95754f22a6bc787e071@stpiusvchapel.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Sunday Mass Schedule at Melville
+DTEND:20261227T163000Z
 LOCATION:Melville
-DTSTART:20270102T130000Z
-SUMMARY:Confessions
-UID:d35ed2ffc921c5f3ecf0dc5b46186077@stpiusvchapel.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270103
-DESCRIPTION:Next Sunday is Vocation Sunday. Please remember to offer your Mass and Holy Communion for more vocations to the priesthood and religious life.
-LOCATION:Saint John the Evangelist
-SUMMARY:Vocation Sunday
-UID:9b79f854ccea83dcc7cd4bc10c546880@stpiusvchapel.org
+DTSTART:20261227T153000Z
+SUMMARY:Mass at Melville
+UID:5cd07feca4c7f41a9eecb451c928748e@stpiusvchapel.org
 END:VEVENT
 END:VCALENDAR
